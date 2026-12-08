@@ -1,5 +1,12 @@
 # Rock Paper Scissors | Digital Logic Design
 
+<p align="center">
+  <img src="https://img.shields.io/badge/HDL-Verilog-blue?style=for-the-badge&logo=verilog&logoColor=white" />
+  <img src="https://img.shields.io/badge/Designed%20With-CircuitVerse-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Domain-Digital%20Electronics-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Design-Logic%20Gates-green?style=for-the-badge" />
+</p>
+
 A two-player Rock Paper Scissors game designed using digital logic gates in **CircuitVerse** and implemented using **Verilog HDL**.
 
 This project demonstrates how a traditional game can be implemented as a digital system using combinational logic, sequential circuits, flip-flops, counters and logic gates.
@@ -57,7 +64,7 @@ The project consists of four main modules:
 rock-paper-scissors-logic-gates/
 │
 ├── CircuitVerse/
-│   └── GameOn Workshop_ Rock Paper Scissor.cv
+│   └── rock_paper_scissors.cv
 │
 ├── Verilog/
 │   └── rock_paper_scissors.v
@@ -114,4 +121,6 @@ The objective of this project is to understand how digital systems can be design
 
 ---
 
-**Designed using CircuitVerse | Implemented using Verilog HDL**
+<p align="center">
+  <b>Designed using CircuitVerse | Implemented using Verilog HDL</b>
+</p>
