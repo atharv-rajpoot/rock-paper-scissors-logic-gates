@@ -63,13 +63,11 @@ The project consists of four main modules:
 ```text
 rock-paper-scissors-logic-gates/
 │
-├── CircuitVerse/
-│   └── rock_paper_scissors.cv
+├── rock_paper_scissors.cv
 │
-├── Verilog/
-│   └── rock_paper_scissors.v
+├── rock_paper_scissors.v
 │
-├── Images/
+├── circuit-images/
 │   ├── Main.png
 │   ├── Player_Box.png
 │   ├── Referee.png
