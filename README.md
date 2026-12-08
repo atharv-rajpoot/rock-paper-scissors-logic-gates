@@ -120,7 +120,13 @@ Through this project, I explored:
 The objective of this project is to understand how digital systems can be designed from fundamental logic gates and translated into a hardware description language.
 
 ---
+**Created by Atharv Rajpoot**
 
-<p align="center">
-  <b>Designed using CircuitVerse | Implemented using Verilog HDL</b>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-atharv--rajpoot-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atharv-rajpoot)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/atharv-rajpoot/)
+
+
+*Learning, experimenting, and building one project at a time.*
+
+*Built with curiosity, consistency, and a little bit of code.*
+
